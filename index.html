@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather Dashboard</h1>
+            <p>Get real-time weather information for any city</p>
+        </header>
+
+        <div class="search-section">
+            <form id="search-form">
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    placeholder="Enter city name..." 
+                    required
+                    autocomplete="off"
+                >
+                <button type="submit">Search</button>
+            </form>
+        </div>
+
+        <div id="error-message" class="error-message"></div>
+        <div id="loading" class="loading">Loading...</div>
+
+        <div id="weather-card" class="weather-card hidden">
+            <div class="weather-header">
+                <h2 id="city-name"></h2>
+                <p id="current-date"></p>
+            </div>
+
+            <div class="weather-main">
+                <div class="temperature-section">
+                    <img id="weather-icon" src="" alt="Weather icon">
+                    <div class="temperature">
+                        <span id="temp"></span>
+                        <span class="unit">°C</span>
+                    </div>
+                </div>
+                <div class="weather-description">
+                    <p id="description"></p>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <div class="detail-info">
+                        <p class="detail-label">Humidity</p>
+                        <p class="detail-value" id="humidity"></p>
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="detail-info">
+                        <p class="detail-label">Wind Speed</p>
+                        <p class="detail-value" id="wind-speed"></p>
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="detail-info">
+                        <p class="detail-label">Feels Like</p>
+                        <p class="detail-value" id="feels-like"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
